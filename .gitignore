@@ -1,0 +1,12 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.class
+*.log
+bot.properties
+sales.db
+*.db-journal
+.DS_Store
+Thumbs.db
